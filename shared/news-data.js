@@ -34,6 +34,14 @@ window.NEWS_DATA = [
 
   // 可點連結的卡片
   {
+    title: "盼解決育兒需求！台中東區親子館、公托開幕　陳雅惠將續盯使用情形",
+    desc: "點一下看更多",
+    date: "2026-11-30",
+    source: "新華報導／記者董惟宣",
+    categories: ["在地建設","教育"],
+    href: "https://ccss3172.blogspot.com/2026/11/blog-post_2725.html?fbclid=IwdGRjcAV64KtleHRuA2FlbQIxMQBwZG9mBWZkaWQWUTMMV4c1cxcZvKjTW_mXsfaeIOS7JXNydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR_OgmybqJF1KScLYzx1H1JO-tHODxSEP1TNwawZNwHPkdi1AqFTw9-t6gOzWg_aem_QWJ2gOCqiehalQgWtqJ5oA&m=1#google_vignette"
+  },
+  {
     title: "「騎到哪裡，服務到哪裡！」民進黨台中市東南區市議員候選人3號陳雅惠自行車掃街 揪出台中公共自行車兩大痛點",
     desc: "點一下看更多",
     date: "2026-11-06",
